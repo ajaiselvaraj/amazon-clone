@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+      <defs>
+        <radialGradient id="pbg" cx="50%" cy="45%" r="65%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#eff6ff"/>
+        </radialGradient>
+        <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+      <rect width="420" height="420" fill="url(#pbg)"/>
+      <ellipse cx="210" cy="348" rx="115" ry="18" fill="#0f172a" opacity="0.10"/>
+      <g filter="url(#sh)">
+        
+  <!-- Slim Fit Denim Jeans -->
+  <path d="M135 72 L285 72 L292 165 L268 345 L218 345 L210 190 L202 345 L152 345 L128 165 Z" fill="#1d4ed8"/>
+  <path d="M135 72 L285 72 L286 96 L134 96 Z" fill="#1e40af"/>
+  <rect x="200" y="75" width="20" height="20" rx="4" fill="#92400e"/>
+  <line x1="210" y1="96" x2="210" y2="145" stroke="#93c5fd" stroke-width="3" stroke-dasharray="6 4"/>
+
+      </g>
+    </svg>

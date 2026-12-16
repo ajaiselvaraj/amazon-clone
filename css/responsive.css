@@ -1,0 +1,268 @@
+/* ==========================================================================
+   RESPONSIVE STYLESHEET (responsive.css)
+   Breakpoints: >=1440px, 1024px, 768px, 375px-430px
+   ========================================================================== */
+
+/* Large Laptops & Desktops (<= 1280px) */
+@media (max-width: 1280px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .wishlist-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .pdp-grid {
+    grid-template-columns: minmax(260px, 370px) 1fr 270px;
+    gap: 20px;
+  }
+}
+
+/* Laptop / Small Desktop (<= 1024px) */
+@media (max-width: 1024px) {
+  .nav-primary {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 12px;
+  }
+
+  .nav-search-wrapper {
+    order: 10;
+    flex: 1 1 100%;
+    margin-top: 2px;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero-slide {
+    height: 390px;
+  }
+
+  .hero-overlay-content {
+    top: 34px;
+    left: 58px;
+    max-width: 460px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .catalog-layout {
+    grid-template-columns: 240px 1fr;
+  }
+
+  .catalog-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pdp-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pdp-gallery {
+    position: static;
+  }
+
+  .pdp-buy-box {
+    grid-column: 1 / -1;
+    position: static;
+  }
+
+  .offers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-panel {
+    position: static;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet (<= 768px) */
+@media (max-width: 768px) {
+  .nav-location,
+  .nav-lang-wrap,
+  .nav-orders-btn {
+    display: none;
+  }
+
+  .hero-slide {
+    height: 340px;
+  }
+
+  .hero-overlay-content {
+    top: 26px;
+    left: 20px;
+    right: 20px;
+    max-width: none;
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.35));
+    padding: 16px;
+    border-radius: var(--radius-md);
+  }
+
+  .hero-dots {
+    bottom: 64px;
+  }
+
+  .home-overlap-container {
+    margin-top: -42px;
+  }
+
+  .product-grid,
+  .wishlist-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  /* Slide-over Filter Drawer on Tablet/Mobile */
+  .catalog-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-filter-toggle {
+    display: inline-flex;
+  }
+
+  .filter-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 310px;
+    max-width: 86vw;
+    z-index: 1250;
+    border-radius: 0;
+    overflow-y: auto;
+    transform: translateX(-105%);
+    transition: transform 0.25s ease;
+  }
+
+  .filter-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .pdp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-item-row {
+    grid-template-columns: 96px 1fr;
+  }
+
+  .cart-item-img {
+    width: 96px;
+    height: 96px;
+  }
+
+  .cart-item-price-col {
+    grid-column: 1 / -1;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+}
+
+/* Mobile (375px - 480px) */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  .nav-primary {
+    padding: 8px 10px;
+    gap: 4px;
+  }
+
+  .logo-text {
+    font-size: 1.2rem;
+  }
+
+  .logo-smile {
+    width: 64px;
+  }
+
+  .nav-account-btn .nav-line-1,
+  .nav-cart-label,
+  .nav-wishlist-label {
+    display: none;
+  }
+
+  .search-category-select {
+    max-width: 86px;
+    padding: 0 6px;
+    font-size: 0.72rem;
+  }
+
+  .hero-slide {
+    height: 300px;
+  }
+
+  .hero-nav-btn {
+    width: 34px;
+    height: 54px;
+  }
+
+  .hero-title {
+    font-size: 1.38rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.86rem;
+    margin-bottom: 12px;
+  }
+
+  .hero-dots {
+    bottom: 36px;
+  }
+
+  .home-overlap-container {
+    margin-top: -20px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .product-grid,
+  .catalog-product-grid,
+  .wishlist-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-card,
+  .pdp-shell,
+  .cart-panel,
+  .summary-panel,
+  .wishlist-panel {
+    padding: 14px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .preset-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card-actions {
+    flex-direction: column;
+  }
+}

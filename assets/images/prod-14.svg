@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+      <defs>
+        <radialGradient id="pbg" cx="50%" cy="45%" r="65%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#f1f5f9"/>
+        </radialGradient>
+        <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+      <rect width="420" height="420" fill="url(#pbg)"/>
+      <ellipse cx="210" cy="348" rx="115" ry="18" fill="#0f172a" opacity="0.10"/>
+      <g filter="url(#sh)">
+        
+  <!-- Cotton Polo Shirt -->
+  <path d="M128 84 L175 66 Q210 90 245 66 L292 84 L326 150 L278 170 L264 132 L264 330 L156 330 L156 132 L142 170 L94 150 Z" fill="#0f172a"/>
+  <polygon points="175,66 210,115 245,66 210,88" fill="#f8fafc"/>
+  <rect x="205" y="102" width="10" height="45" fill="#334155"/>
+  <circle cx="210" cy="116" r="3" fill="#ffffff"/>
+  <circle cx="210" cy="134" r="3" fill="#ffffff"/>
+
+      </g>
+    </svg>

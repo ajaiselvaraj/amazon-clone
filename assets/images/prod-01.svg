@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+      <defs>
+        <radialGradient id="pbg" cx="50%" cy="45%" r="65%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#f1f5f9"/>
+        </radialGradient>
+        <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+      <rect width="420" height="420" fill="url(#pbg)"/>
+      <ellipse cx="210" cy="348" rx="115" ry="18" fill="#0f172a" opacity="0.10"/>
+      <g filter="url(#sh)">
+        
+  <!-- Wireless ANC Headphones -->
+  <path d="M115 210 C115 105, 305 105, 305 210" fill="none" stroke="#1e293b" stroke-width="20" stroke-linecap="round"/>
+  <path d="M126 175 C140 120, 280 120, 294 175" fill="none" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+  <rect x="88" y="192" width="48" height="96" rx="24" fill="#0f172a"/>
+  <rect x="102" y="206" width="22" height="68" rx="11" fill="#334155"/>
+  <rect x="284" y="192" width="48" height="96" rx="24" fill="#0f172a"/>
+  <rect x="296" y="206" width="22" height="68" rx="11" fill="#334155"/>
+  <circle cx="112" cy="240" r="6" fill="#d97706"/>
+  <circle cx="308" cy="240" r="6" fill="#d97706"/>
+
+      </g>
+    </svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 28">
+  <path d="M8 17 L13 22 L21 10" fill="none" stroke="#ff9900" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="26" y="20" font-family="Arial, sans-serif" font-weight="800" font-size="18" fill="#00a8e1">prime</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+      <defs>
+        <radialGradient id="pbg" cx="50%" cy="45%" r="65%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#ecfeff"/>
+        </radialGradient>
+        <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+      <rect width="420" height="420" fill="url(#pbg)"/>
+      <ellipse cx="210" cy="348" rx="115" ry="18" fill="#0f172a" opacity="0.10"/>
+      <g filter="url(#sh)">
+        
+  <!-- Galaxy S25 Ultra -->
+  <rect x="134" y="52" width="152" height="312" rx="14" fill="#1e293b" stroke="#94a3b8" stroke-width="4"/>
+  <rect x="142" y="60" width="136" height="296" rx="10" fill="#0ea5e9" opacity="0.88"/>
+  <circle cx="210" cy="74" r="5" fill="#0f172a"/>
+  <polygon points="142,260 220,160 278,220 278,356 142,356" fill="#0369a1" opacity="0.7"/>
+  <!-- S-Pen -->
+  <rect x="298" y="100" width="12" height="215" rx="6" fill="#334155"/>
+  <polygon points="298,315 310,315 304,332" fill="#94a3b8"/>
+
+      </g>
+    </svg>

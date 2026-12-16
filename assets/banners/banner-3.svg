@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#06281e"/>
+          <stop offset="100%" stop-color="#0f5132"/>
+        </linearGradient>
+        <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.85"/>
+          <stop offset="100%" stop-color="#34d399" stop-opacity="0.75"/>
+        </linearGradient>
+        <linearGradient id="fadeBottom" x1="0%" y1="60%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#eaeded" stop-opacity="0"/>
+          <stop offset="100%" stop-color="#eaeded" stop-opacity="0.95"/>
+        </linearGradient>
+      </defs>
+      <rect width="1600" height="560" fill="url(#bg)"/>
+      <circle cx="280" cy="120" r="240" fill="#34d399" opacity="0.08"/>
+      <circle cx="900" cy="420" r="220" fill="#fbbf24" opacity="0.08"/>
+      
+        <g transform="translate(1060, 80)">
+          <circle cx="220" cy="200" r="185" fill="#34d399" opacity="0.14"/>
+          <rect x="85" y="100" width="150" height="220" rx="26" fill="#0d261f" stroke="#34d399" stroke-width="3.5"/>
+          <rect x="115" y="128" width="90" height="44" rx="8" fill="#064e3b"/>
+          <circle cx="160" cy="235" r="38" fill="#065f46" stroke="#fbbf24" stroke-width="3"/>
+          <rect x="260" y="140" width="110" height="180" rx="16" fill="#11382d" stroke="#fbbf24" stroke-width="3"/>
+          <path d="M275 140 L355 140 L345 108 L285 108 Z" fill="#34d399" opacity="0.8"/>
+        </g>
+        
+      <rect y="360" width="1600" height="200" fill="url(#fadeBottom)"/>
+    </svg>

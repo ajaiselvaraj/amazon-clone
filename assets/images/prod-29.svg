@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+      <defs>
+        <radialGradient id="pbg" cx="50%" cy="45%" r="65%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#eff6ff"/>
+        </radialGradient>
+        <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+      <rect width="420" height="420" fill="url(#pbg)"/>
+      <ellipse cx="210" cy="348" rx="115" ry="18" fill="#0f172a" opacity="0.10"/>
+      <g filter="url(#sh)">
+        
+  <!-- Next-Gen Gaming Console Slim -->
+  <path d="M148 76 L272 64 L272 346 L148 334 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+  <rect x="188" y="70" width="44" height="270" fill="#0f172a"/>
+  <line x1="192" y1="84" x2="192" y2="210" stroke="#2563eb" stroke-width="4"/>
+  <line x1="228" y1="84" x2="228" y2="210" stroke="#2563eb" stroke-width="4"/>
+
+      </g>
+    </svg>

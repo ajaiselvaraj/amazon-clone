@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+      <defs>
+        <radialGradient id="pbg" cx="50%" cy="45%" r="65%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#f1f5f9"/>
+        </radialGradient>
+        <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+      <rect width="420" height="420" fill="url(#pbg)"/>
+      <ellipse cx="210" cy="348" rx="115" ry="18" fill="#0f172a" opacity="0.10"/>
+      <g filter="url(#sh)">
+        
+  <!-- Adjustable Dumbbells -->
+  <rect x="85" y="192" width="250" height="36" rx="10" fill="#475569"/>
+  <rect x="92" y="128" width="34" height="164" rx="10" fill="#0f172a"/>
+  <rect x="130" y="142" width="24" height="136" rx="8" fill="#dc2626"/>
+  <rect x="294" y="128" width="34" height="164" rx="10" fill="#0f172a"/>
+  <rect x="266" y="142" width="24" height="136" rx="8" fill="#dc2626"/>
+
+      </g>
+    </svg>

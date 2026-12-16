@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+      <defs>
+        <radialGradient id="pbg" cx="50%" cy="45%" r="65%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#fef9c3"/>
+        </radialGradient>
+        <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+      <rect width="420" height="420" fill="url(#pbg)"/>
+      <ellipse cx="210" cy="348" rx="115" ry="18" fill="#0f172a" opacity="0.10"/>
+      <g filter="url(#sh)">
+        
+  <!-- GaN 65W Fast Charger -->
+  <rect x="148" y="118" width="124" height="156" rx="22" fill="#1e293b"/>
+  <rect x="164" y="136" width="92" height="120" rx="14" fill="#334155"/>
+  <rect x="174" y="90" width="14" height="32" rx="3" fill="#cbd5e1"/>
+  <rect x="232" y="90" width="14" height="32" rx="3" fill="#cbd5e1"/>
+  <rect x="190" y="165" width="40" height="14" rx="5" fill="#38bdf8"/>
+  <rect x="190" y="195" width="40" height="14" rx="5" fill="#fbbf24"/>
+  <text x="210" y="242" text-anchor="middle" font-family="Arial" font-weight="800" font-size="18" fill="#f8fafc">65W</text>
+
+      </g>
+    </svg>

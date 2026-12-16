@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+      <defs>
+        <radialGradient id="pbg" cx="50%" cy="45%" r="65%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#f8fafc"/>
+        </radialGradient>
+        <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+      <rect width="420" height="420" fill="url(#pbg)"/>
+      <ellipse cx="210" cy="348" rx="115" ry="18" fill="#0f172a" opacity="0.10"/>
+      <g filter="url(#sh)">
+        
+  <!-- Portable Bluetooth Speaker -->
+  <rect x="92" y="145" width="236" height="126" rx="63" fill="#0f766e"/>
+  <rect x="104" y="157" width="212" height="102" rx="51" fill="#14b8a6" opacity="0.35"/>
+  <circle cx="150" cy="208" r="34" fill="#115e59"/>
+  <circle cx="270" cy="208" r="34" fill="#115e59"/>
+  <circle cx="210" cy="158" r="5" fill="#ffffff"/>
+  <circle cx="192" cy="158" r="4" fill="#ccfbf1"/>
+  <circle cx="228" cy="158" r="4" fill="#ccfbf1"/>
+
+      </g>
+    </svg>

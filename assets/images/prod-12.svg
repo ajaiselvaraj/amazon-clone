@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+      <defs>
+        <radialGradient id="pbg" cx="50%" cy="45%" r="65%">
+          <stop offset="0%" stop-color="#ffffff"/>
+          <stop offset="100%" stop-color="#fff7ed"/>
+        </radialGradient>
+        <filter id="sh" x="-15%" y="-15%" width="130%" height="130%">
+          <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.16"/>
+        </filter>
+      </defs>
+      <rect width="420" height="420" fill="url(#pbg)"/>
+      <ellipse cx="210" cy="348" rx="115" ry="18" fill="#0f172a" opacity="0.10"/>
+      <g filter="url(#sh)">
+        
+  <!-- Running Sneakers -->
+  <path d="M75 262 C80 218, 130 165, 172 150 L218 188 C258 212, 315 215, 345 245 C352 260, 340 278, 320 280 L88 280 C72 280, 70 270, 75 262 Z" fill="#ea580c"/>
+  <path d="M76 266 L344 266 C348 282, 336 294, 316 294 L90 294 C74 294, 72 280, 76 266 Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  <path d="M150 220 L250 238" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <line x1="168" y1="170" x2="196" y2="178" stroke="#fed7aa" stroke-width="5" stroke-linecap="round"/>
+  <line x1="180" y1="184" x2="208" y2="192" stroke="#fed7aa" stroke-width="5" stroke-linecap="round"/>
+
+      </g>
+    </svg>
